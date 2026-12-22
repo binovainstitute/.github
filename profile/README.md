@@ -1,25 +1,26 @@
 # Binova Institute (Open Source)
 
-**Corporate Transformation & Applied AI Execution Lab** oleh **PT Inovasi Berdampak Besar** (bagian dari ekosistem TNYI & SBB Holding).
+**Business & Management Knowledge & Learning Hub** operated by **PT Inovasi Berdampak Besar** (part of the TNYI & SBB Holding ecosystem, Indonesia).
 
-Kami membuka kerangka kerja keputusan bisnis, instrumen audit keuangan, dataset benchmark emiten publik Indonesia, dan alur kerja AI secara terbuka agar pemilik bisnis, direksi, praktisi, dan akademisi bisa mengambil keputusan berbasis angka secara cepat dan terukur.
+We publish open-access business decision frameworks, financial review tools, audited public-company benchmark datasets, and AI Copilot workflows so founders, executives, finance practitioners, educators, and AI developers can make fast, numbers-backed business decisions.
 
-## Proyek Open Source Utama
+## Featured Open-Source Project
 
-| Repositori | Deskripsi | Lisensi |
+| Repository | Description | License |
 | :--- | :--- | :--- |
-| [**financial-decision-canvas**](https://github.com/binovainstitute/financial-decision-canvas) | **Financial Decision Canvas (5 Gerbang)**, **Financial Review Canvas**, mesin hitung JavaScript tanpa dependensi, aplikasi HTML interaktif offline, 4 studi kasus emiten Bursa Efek Indonesia FY2025 (NAYZ, PPGL, MIKA, MYOR), dan AI Copilot Keuangan. | **CC BY-SA 4.0** (konten/kanvas/dataset) & **Apache 2.0** (kode) |
+| [**financial-decision-canvas**](https://github.com/binovainstitute/financial-decision-canvas) | **Financial Decision Canvas (5 Gates)**, **Financial Review Canvas**, zero-dependency JavaScript evaluation engine (MCP-ready), offline interactive HTML app, 4 audited Indonesia Stock Exchange (IDX) FY2025 benchmark cases (NAYZ, PPGL, MIKA, MYOR), and AI Financial Copilot pack. | **CC BY-SA 4.0** (content/canvas/datasets) & **Apache 2.0** (code) |
 
-## Prinsip Lisensi Terbuka Binova
+## Open Licensing Principles
 
-- **Gratis dipakai, dibagikan, dan diadaptasi** (termasuk untuk keperluan komersial, rapat direksi, pelatihan, dan kampus) dengan **atribusi resmi ke Binova Institute**.
-- **Pemakaian internal korporat 100% privat:** Mengisi atau memodifikasi kanvas untuk kebutuhan internal perusahaan tidak pernah mewajibkan publikasi data atau dokumen internal ke publik. Syarat ShareAlike hanya berlaku jika template hasil modifikasi dipublikasikan ulang ke publik.
-- **Merek & Endorsement:** Lisensi terbuka mencakup konten dan kode, bukan izin penggunaan nama atau logo Binova Institute untuk mengklaim dukungan (endorsement) resmi pihak ketiga.
+- **Free to use, share, and adapt** (including for commercial use, boardroom meetings, corporate training, and academic courses) with **proper attribution to Binova Institute**.
+- **100% private internal corporate use:** Filling out or modifying the canvas for internal company decisions never requires you to publish confidential financial data or internal documents. ShareAlike applies only when modified templates are redistributed publicly.
+- **Trademarks & Endorsement:** Open licenses cover content and code only, and do not grant permission to use the Binova Institute name or logo to imply official endorsement of third-party products or services.
 
-## Tautan Resmi
+## Official Links
 
 - **Website:** [binovainstitute.com](https://binovainstitute.com/)
-- **Halaman Financial Decision Canvas:** [binovainstitute.com/financial-decision-canvas/](https://binovainstitute.com/financial-decision-canvas/)
-- **Paket Lengkap Google Drive (PDF Fillable & Google Sheets 10 Tab):** [Buka Folder Google Drive](https://drive.google.com/drive/folders/1e0umIeG0s3L2E_uMfONBsjSg8XJsBCwk)
-- **Pendampingan Korporat (Boardroom Clinic B2B):** [Jadwalkan Sesi Korporat](https://tally.so/r/0V8M0Q)
-- **Kontak Resmi:** [info@binovainstitute.com](mailto:info@binovainstitute.com)
+- **Financial Decision Canvas Page:** [binovainstitute.com/financial-decision-canvas/](https://binovainstitute.com/financial-decision-canvas/)
+- **Complete Bundle on Google Drive (Fillable PDF & 10-Tab Google Sheets):** [Open Official Google Drive Folder](https://drive.google.com/drive/folders/1e0umIeG0s3L2E_uMfONBsjSg8XJsBCwk)
+- **Corporate Advisory (B2B Boardroom Pack):** [binovainstitute.com/boardroom-pack/](https://binovainstitute.com/boardroom-pack/)
+- **Social Channels:** [Instagram](https://www.instagram.com/binovainstitute) | [Threads](https://www.threads.com/@binovainstitute) | [YouTube](https://www.youtube.com/@binovainstitute) | [LinkedIn](https://www.linkedin.com/company/binovainstitute/)
+- **Contact:** [info@binovainstitute.com](mailto:info@binovainstitute.com)

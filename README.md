@@ -1,2 +1,3 @@
 # .github
-Profil organisasi dan konfigurasi komunitas open source Binova Institute (PT Inovasi Berdampak Besar).
+
+Organization profile and open-source community configuration for **Binova Institute** (PT Inovasi Berdampak Besar).

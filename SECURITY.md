@@ -1,12 +1,12 @@
-# Kebijakan Keamanan (Security Policy)
+# Security Policy
 
-Terima kasih telah membantu menjaga keamanan proyek open source **Binova Institute (PT Inovasi Berdampak Besar)**.
+Thank you for helping keep **Binova Institute (PT Inovasi Berdampak Besar)** open-source projects secure.
 
-## Melaporkan Kerentanan
+## Reporting a Vulnerability
 
-Jika kamu menemukan celah keamanan pada kode, aplikasi web offline, atau skrip di repositori `binovainstitute`, mohon **jangan** mempublikasikannya di Issue publik terlebih dahulu. Kirimkan laporan secara privat ke:
+If you discover a security vulnerability in any code, offline web application, or script under the `binovainstitute` organization, please **do not** disclose it in a public GitHub Issue first. Send a private report to:
 
 - **Email:** `info@binovainstitute.com`
-- **Subjek:** `[Security] <nama-repositori> - Ringkasan singkat`
+- **Subject:** `[Security] <repository-name> - Brief summary`
 
-Sertakan langkah reproduksi dan dampak potensialnya. Kami akan merespons konfirmasi penerimaan dalam 3 hari kerja.
+Please include reproduction steps and the potential impact. We will acknowledge receipt within 3 business days.
